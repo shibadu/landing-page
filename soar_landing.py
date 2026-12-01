@@ -43,6 +43,11 @@ DASHBOARDS = [
 st.markdown(
     """
     <style>
+      /* hide Share / star / edit / GitHub / menu toolbar */
+      [data-testid="stToolbar"], [data-testid="stAppToolbar"],
+      [data-testid="stHeader"], [data-testid="stDecoration"],
+      #MainMenu, header {display: none !important; visibility: hidden !important;}
+      footer {visibility: hidden;}
       .block-container {max-width: 820px; padding-top: 3rem;}
       .soar-title {text-align:center; font-size:2.2rem; font-weight:700; margin-bottom:0;}
       .soar-sub   {text-align:center; color:#6b7280; margin-top:.25rem; margin-bottom:2rem;}
