@@ -1,13 +1,6 @@
 """
 SOAR Study - Landing page
-Run:  streamlit run soar_landing.py
 
-Set the two dashboard URLs either in .streamlit/secrets.toml:
-
-    DASH1_URL = "https://your-dashboard-1.streamlit.app"
-    DASH2_URL = "https://your-dashboard-2.streamlit.app"
-
-or edit the DASHBOARDS list below.
 """
 import streamlit as st
 
@@ -26,7 +19,7 @@ DASHBOARDS = [
     {
         "icon": "📊",
         "title": "SOAR Study Dashboard",
-        "desc": "Enrolment, retention, CONSORT flow, demographics and data quality checks.",
+        "desc": "Enrolment, retention, AE and safety.",
         "url": _url("DASH1_URL", "https://soar-study-dashboard.streamlit.app/"),
         "note": "",
     },
